@@ -15,6 +15,7 @@ export const skillCategories: SkillCategory[] = [
       'JavaScript',
       'Node.js',
       'NestJS',
+      'Payload CMS',
       'REST APIs',
       'API Integration',
       'Auth & Authorization',

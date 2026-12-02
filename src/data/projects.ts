@@ -120,6 +120,29 @@ export const projects: Project[] = [
     },
   },
   {
+    titleEn: 'Distrito Roofing — Waterproofing E-commerce',
+    titleEs: 'Distrito Roofing — E-commerce de Impermeabilización',
+    descriptionEn:
+      'E-commerce storefront built at Wenova for a waterproofing materials distributor in Northern Mexico',
+    descriptionEs:
+      'Tienda en línea desarrollada en Wenova para un distribuidor de materiales de impermeabilización del norte de México',
+    tech: ['Next.js', 'TypeScript', 'Payload CMS', 'Tailwind CSS', 'Mercado Pago', 'PayPal'],
+    link: 'https://www.distritoroofing.com/',
+    category: 'personal',
+    highlights: {
+      en: [
+        'Built a 215+ SKU catalog with search, filters by category, brand, presentation and color, and price sorting',
+        'Implemented cart, customer account and order lookup flows plus a checkout with PayPal, Mercado Pago and bank transfer',
+        'Modeled products and technical content in Payload CMS with a technical hub, datasheets and application guides',
+      ],
+      es: [
+        'Catálogo de más de 215 SKUs con búsqueda, filtros por categoría, marca, presentación y color, y ordenamiento por precio',
+        'Carrito, cuenta de cliente y consulta de pedidos, con checkout por PayPal, Mercado Pago y transferencia bancaria',
+        'Productos y contenido técnico modelados en Payload CMS, con centro técnico, fichas y guías de aplicación',
+      ],
+    },
+  },
+  {
     titleEn: 'OrderBot "Bella" — AI Restaurant Ordering Agent',
     titleEs: 'OrderBot "Bella" — Agente de Pedidos con IA',
     descriptionEn:
