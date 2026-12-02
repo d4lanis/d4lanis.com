@@ -321,7 +321,7 @@ const navItems = [
   function initTheme() {
     const toggles = document.querySelectorAll('[data-theme-toggle]');
     const themeMeta = document.querySelector('meta[name="theme-color"]');
-    const applyTheme = (theme) => {
+    const applyTheme = (theme: string) => {
       document.documentElement.setAttribute('data-theme', theme);
       if (themeMeta) {
         themeMeta.setAttribute('content', theme === 'dark' ? '#111310' : '#FBFAF7');
