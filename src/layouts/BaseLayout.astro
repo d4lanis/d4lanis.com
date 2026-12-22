@@ -69,6 +69,16 @@ const ogLocale = lang === 'es' ? 'es_MX' : 'en_US';
 
     <slot name="head" />
 
+    <!-- Google Tag Manager -->
+    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-M23LV9M8"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+    </script>
+
     <script is:inline>
       (function () {
         const doc = document.documentElement;
